@@ -6,6 +6,7 @@ export * from './permissions';
 export * from './setters';
 export * from './payment';
 export * from './calculations';
+export * from './live-activity';
 
 import * as Types from './taketkt-types';
 import * as Schemas from './schema';
@@ -16,7 +17,16 @@ import * as Setters from './setters';
 import * as Payment from './payment';
 import * as Calculations from './calculations';
 
-export { Types, Schemas, Utils, Roles, Permissions, Setters, Payment, Calculations };
+export {
+  Types,
+  Schemas,
+  Utils,
+  Roles,
+  Permissions,
+  Setters,
+  Payment,
+  Calculations,
+};
 
 // export * as Types from './taketkt-types';
 // export * as Utils from './utils';
