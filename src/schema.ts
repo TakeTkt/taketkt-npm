@@ -798,8 +798,11 @@ export const authSessionSchema = z.object({
 
 export const pushTokenRegistrationSchema = z.object({
   token: z.string().min(1).max(512),
-  provider: z.enum(['expo', 'fcm', 'apns']).default('expo'),
+  /** `apns-la-start`: iOS token that lets the API start a Live Activity. */
+  provider: z.enum(['expo', 'fcm', 'apns', 'apns-la-start']).default('expo'),
   platform: z.enum(['ios', 'android', 'web']).optional(),
+  /** App language, for translated pushes and Live Activities. */
+  locale: z.enum(['en', 'ar']).optional(),
 });
 
 export const authErrorCodeSchema = z.enum([
